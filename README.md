@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./yuno-banner-mono.png" width="100%" alt="Banner da Yuno Gasai em preto e cinza" />
-
 # Andrade
 
 **Vibe Coder · Linux & Minecraft**
