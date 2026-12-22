@@ -1,4 +1,4 @@
-<h1 align="center">:p</h1>
+<h1 align="center">>:</h1>
 
 <img align="right" width="220" src="https://media1.tenor.com/m/8TW36Ma1zPYAAAAC/kitten-cat.gif" alt="gatinho acenando">
 
