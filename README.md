@@ -5,7 +5,7 @@
 > oi, eu sou o andrade  
 > curto jogos, música e anime
 >
-> programo por diversão e deixo por aqui  
+> fico vibe codando por diversão e deixo por aqui  
 > os projetos que faço no meu tempo livre
 
 <br clear="right">
