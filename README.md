@@ -1,46 +1,25 @@
-<div align="center">
+<h1 align="center">✦ &nbsp; Andrade &nbsp; ✦</h1>
 
-# Andrade
+<p align="center">
+  Crio mods e configuro servidores de Minecraft.<br>
+  Meu projeto atual é um bot que monta mapas de pixel art com carpetes.
+</p>
 
-**Minecraft**
+<p align="center">
+  <code>Java</code> &nbsp; <code>Fabric</code> &nbsp; <code>JavaScript</code>
+</p>
 
+### Projetos
 
-
-</div>
-
-<br />
-
-<div align="center">
-
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42" height="42" alt="Java" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" />
-
-<sub>Hyprland · Fedora · Java · JavaScript</sub>
-
-</div>
-
-<br />
-
-### projetos
-
-| Projeto | Sobre |
-| :--- | :--- |
-| [**Favelaw Strict**](https://github.com/AndradeSprunk/Favelaw-Strict) | Pacote do servidor Minecraft com mundos e plugins. |
-| [**NCP Pratice**](https://github.com/AndradeSprunk/ncp-pratice) | Configuração NCP Anti Cheat para practice. |
-
-<br />
-
-### github
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AndradeSprunk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e8a0bc&icon_color=e8a0bc&text_color=c9d1d9" width="470" alt="Estatísticas públicas do GitHub de AndradeSprunk" />
-
----
-
-**let's build something.**
-
-<sub>Discord: <code>014hollow</code></sub>
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndradeSprunk/Favelaw-Strict">Favelaw Strict ↗</a></h3>
+      <p>Mundos e plugins do servidor Favelaw Strict em um só pacote.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndradeSprunk/ncp-pratice">NCP Pratice ↗</a></h3>
+      <p>Configuração do anticheat NCP para servidores de treino de PvP.</p>
+    </td>
+  </tr>
+</table>
