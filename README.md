@@ -1,8 +1,6 @@
 <h1 align="center">:p</h1>
 
-<img align="right" width="220" src="https://media.tenor.com/_paLCotT3AEAAAAC/67-6767.gif" alt="67 cat">
-
-### about me
+<img align="right" width="220" src="https://media1.tenor.com/m/8TW36Ma1zPYAAAAC/kitten-cat.gif" alt="kitten waving hello">
 
 > hey, i'm andrade  
 > brazil  
@@ -10,8 +8,6 @@
 > i build bases on floating mushrooms  
 > and spend way too long picking a username  
 > just to find out it's taken
-
-<br clear="right">
 
 ---
 
