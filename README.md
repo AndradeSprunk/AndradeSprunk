@@ -1,6 +1,6 @@
 <h1 align="center">>:</h1>
 
-<img align="right" width="220" src="https://media1.tenor.com/m/8TW36Ma1zPYAAAAC/kitten-cat.gif" alt="gatinho acenando">
+<img align="right" width="150" src="./assets/gatinho.webp" alt="Filhote de leopardo-das-neves com corações cor-de-rosa">
 
 > oi, eu sou o andrade  
 > curto jogos, música e anime
