@@ -2,7 +2,7 @@
 
 # Andrade
 
-**Vibe Coder · Linux & Minecraft**
+**Minecraft**
 
 <sub>Fedora no sistema. Hyprland no desktop. Ideias virando código.</sub>
 
